@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.development
+.env.local
+.env.*.local
+*.log
+.DS_Store
+bruno/environments/.env.local
+bruno/environments/*.local.bru

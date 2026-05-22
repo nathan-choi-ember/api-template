@@ -1,0 +1,16 @@
+meta {
+  name: GetUser
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/users/octocat
+  body: none
+  auth: none
+}
+
+docs {
+  Fetch a single user's public profile.
+  Mirrors the GetUser action — src/services/github/actions/GetUser/.
+}

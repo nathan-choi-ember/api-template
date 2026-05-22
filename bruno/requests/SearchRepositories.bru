@@ -1,0 +1,22 @@
+meta {
+  name: SearchRepositories
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/search/repositories?q=user:octocat&sort=stars&per_page=5
+  body: none
+  auth: none
+}
+
+params:query {
+  q: user:octocat
+  sort: stars
+  per_page: 5
+}
+
+docs {
+  Search public repositories.
+  Mirrors the SearchRepositories action — src/services/github/actions/SearchRepositories/.
+}
